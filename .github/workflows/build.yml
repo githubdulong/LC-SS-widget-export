@@ -6,6 +6,8 @@ on:
       - 'LCFloatingMenu/**'
       - '.github/workflows/lc-floating-menu.yml'
       - '.github/workflows/build.yml'
+      - 'SideStoreTranslator/**'
+      - '.github/workflows/sidestore-translator.yml'
   pull_request:
   workflow_dispatch:
     inputs: 
