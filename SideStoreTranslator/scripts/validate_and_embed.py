@@ -13,7 +13,10 @@ FORMAT = re.compile(r"%(?:\d+\$)?[-+#0]*(?:\d+|\*)?(?:\.(?:\d+|\*))?(?:hh|ll|h|l
 
 
 def placeholder_signature(text):
-    return sorted(m.group(0) for m in FORMAT.finditer(text) if m.group(0) != "%%")
+    # Normalize positional specifiers (%3$@) to their type (%@) so a
+    # translation may safely reorder arguments with explicit positions.
+    return sorted(re.sub(r"%\d+\$", "%", m.group(0))
+                  for m in FORMAT.finditer(text) if m.group(0) != "%%")
 
 
 def implicit_placeholder_order(text):
@@ -49,9 +52,12 @@ def run(dictionary_path, inventory_path, output_path):
         assert placeholder_signature(source) == placeholder_signature(target), (
             f"placeholder mismatch: {source!r} -> {target!r}"
         )
-        assert implicit_placeholder_order(source) == implicit_placeholder_order(target), (
-            f"placeholder argument order mismatch: {source!r} -> {target!r}"
-        )
+        # Positional specifiers (%3$@) name their arguments explicitly and
+        # may reorder freely; only implicit placeholders must keep order.
+        if not re.search(r"%\d+\$", target):
+            assert implicit_placeholder_order(source) == implicit_placeholder_order(target), (
+                f"placeholder argument order mismatch: {source!r} -> {target!r}"
+            )
         assert "\x00" not in source and "\x00" not in target
     payload = json.dumps(data, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
     assert len(payload) < 1024 * 1024, "embedded JSON too large"
