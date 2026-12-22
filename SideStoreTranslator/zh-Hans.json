@@ -7657,6 +7657,8 @@
     "iOS %@ or earlier": "iOS %@ 或更早版本",
     "iOS %@ or later": "iOS %@ 或更高版本",
     "iOS Version Check": "iOS 版本检查",
+    "idevice": "idevice 后端",
+    "libimobiledevice": "libimobiledevice 后端",
     "ms": "毫秒",
     "nightly": "每夜构建版",
     "none are available": "没有可用项",
