@@ -7215,6 +7215,25 @@
     "Direction": "方向",
     "Stable": "稳定版",
     "release": "正式版",
-    "Release": "正式版"
+    "Release": "正式版",
+    "Audio": "音频",
+    "Silent keepalive background audio loop": "静音后台音频循环保活",
+    "Low-power keepalive background location": "低功耗后台定位保活",
+    "Common Name": "通用名称",
+    "Country": "国家",
+    "Locality": "城市",
+    "Organizational Unit": "组织单位",
+    "State": "州/省",
+    "Keep All": "全部保留",
+    "Remove All": "全部移除",
+    "Use Main Profile": "使用主配置描述文件",
+    "Failed to fetch Apple WWDR intermediate certificate.": "获取 Apple WWDR 中间证书失败。",
+    "Failed to parse the certificate data.": "解析证书数据失败。",
+    "File password cannot be the same as Apple ID password stored in secure keychain.": "文件密码不能与安全钥匙串中存储的 Apple ID 密码相同。",
+    "Incorrect password or corrupted backup file.": "密码不正确或备份文件已损坏。",
+    "Invalid password.": "密码无效。",
+    "The backup file format is invalid.": "备份文件格式无效。",
+    "The certificate has expired.": "证书已过期。",
+    "The certificate was revoked by Apple.": "证书已被 Apple 撤销。"
   }
 }

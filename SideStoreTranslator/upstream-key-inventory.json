@@ -7382,6 +7382,25 @@
     "Direction": "LiveContainer/SideStore LiveContainerSupport verified UI string (2026-12-22)",
     "Stable": "LiveContainer/SideStore LiveContainerSupport verified UI string (2026-12-22)",
     "release": "LiveContainer/SideStore LiveContainerSupport verified UI string (2026-12-22)",
-    "Release": "LiveContainer/SideStore LiveContainerSupport verified UI string (2026-12-22)"
+    "Release": "LiveContainer/SideStore LiveContainerSupport verified UI string (2026-12-22)",
+    "Audio": "LiveContainer/SideStore LiveContainerSupport verified UI string (2026-12-22)",
+    "Silent keepalive background audio loop": "LiveContainer/SideStore LiveContainerSupport verified UI string (2026-12-22)",
+    "Low-power keepalive background location": "LiveContainer/SideStore LiveContainerSupport verified UI string (2026-12-22)",
+    "Common Name": "LiveContainer/SideStore LiveContainerSupport verified UI string (2026-12-22)",
+    "Country": "LiveContainer/SideStore LiveContainerSupport verified UI string (2026-12-22)",
+    "Locality": "LiveContainer/SideStore LiveContainerSupport verified UI string (2026-12-22)",
+    "Organizational Unit": "LiveContainer/SideStore LiveContainerSupport verified UI string (2026-12-22)",
+    "State": "LiveContainer/SideStore LiveContainerSupport verified UI string (2026-12-22)",
+    "Keep All": "LiveContainer/SideStore LiveContainerSupport verified UI string (2026-12-22)",
+    "Remove All": "LiveContainer/SideStore LiveContainerSupport verified UI string (2026-12-22)",
+    "Use Main Profile": "LiveContainer/SideStore LiveContainerSupport verified UI string (2026-12-22)",
+    "Failed to fetch Apple WWDR intermediate certificate.": "LiveContainer/SideStore LiveContainerSupport verified UI string (2026-12-22)",
+    "Failed to parse the certificate data.": "LiveContainer/SideStore LiveContainerSupport verified UI string (2026-12-22)",
+    "File password cannot be the same as Apple ID password stored in secure keychain.": "LiveContainer/SideStore LiveContainerSupport verified UI string (2026-12-22)",
+    "Incorrect password or corrupted backup file.": "LiveContainer/SideStore LiveContainerSupport verified UI string (2026-12-22)",
+    "Invalid password.": "LiveContainer/SideStore LiveContainerSupport verified UI string (2026-12-22)",
+    "The backup file format is invalid.": "LiveContainer/SideStore LiveContainerSupport verified UI string (2026-12-22)",
+    "The certificate has expired.": "LiveContainer/SideStore LiveContainerSupport verified UI string (2026-12-22)",
+    "The certificate was revoked by Apple.": "LiveContainer/SideStore LiveContainerSupport verified UI string (2026-12-22)"
   }
 }
