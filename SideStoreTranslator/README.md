@@ -1,5 +1,19 @@
 # SideStoreTranslator
 
+> **来源说明**：本仓库维护更新汉化包 `zh-Hans.json`（基于原插件），插件本体来自原处，汉化包持续维护。
+>
+> - 原仓库：[dompling/LC-SS-widget-export](https://github.com/dompling/LC-SS-widget-export)，分支 `feat/sidestore-translator`，Release [`sidestore-translator-settings-20261116-163605`](https://github.com/dompling/LC-SS-widget-export/releases/tag/sidestore-translator-settings-20261116-163605)
+> - 原作者：**dompling（丫丫）**，特此致谢；本仓库仅同步插件并维护更新汉化词典，**非原创**。
+> - 最新汉化包：**7297 条**，按 LiveContainer/SideStore `LiveContainerSupport` 分支 `6c257acf` 全量核查补齐（覆盖安装、权限审查、高级设置等）。
+
+## 安装与使用
+
+1. 下载 `SideStoreTranslator.dylib`，导入 LC 插件并签名。
+2. 在 LC 开发者设置中开启 **Load Tweaks to LiveContainer Itself**。
+3. 完全退出并重开 LC，再启动内置 SideStore。
+4. 更新译文：把 `zh-Hans.json` 放到 `我的手机/LiveContainer/SideStoreTranslator/zh-Hans.json`，然后完全重启 LC。
+5. 适用范围：LC+SS 内置 SideStore；不汉化 LC 首页或其他应用。
+
 A **standalone iOS arm64 dylib** for LC+SS built-in SideStore.
 Not part of `LCFloatingMenu.dylib`; no floating-menu UI or code changes.
 
